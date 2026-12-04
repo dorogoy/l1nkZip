@@ -23,7 +23,7 @@ dependencies = [
     "ruff==0.17.6",
     "slowapi==0.1.10",
     "ty>=0.0.1a19",
-    "uvicorn==0.54.0",
+    "uvicorn==0.55.0",
     "validators==0.36.0",
 ]
 
