@@ -5,6 +5,15 @@
 
 * **deps:** bump fastapi from 0.120.0 to 0.135.1 ([e44ab02](https://github.com/dorogoy/l1nkZip/commit/e44ab02e62c76b413c2e03fb4c18342ee4f4a980))
 
+## [1.3.9](https://github.com/dorogoy/l1nkZip/compare/v1.3.8...v1.3.9) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** bump fastapi from 0.165.0 to 0.165.2 ([c1d05f4](https://github.com/dorogoy/l1nkZip/commit/c1d05f41549a2fdb4a1c46ef103535db520a56e9))
+* **deps:** bump httpx from 0.28.1 to 0.29.0 ([7c47bdc](https://github.com/dorogoy/l1nkZip/commit/7c47bdce204ea4b05dea93c132345e5fd259080f))
+* **deps:** bump ty from 0.0.112 to 1.5.0 ([2fdb0e9](https://github.com/dorogoy/l1nkZip/commit/2fdb0e9912d6e586671e3f064c52ec402394c580))
+
 ## [1.3.8](https://github.com/dorogoy/l1nkZip/compare/v1.3.7...v1.3.8) (2026-12-04)
 
 
