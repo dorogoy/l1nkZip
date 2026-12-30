@@ -5,6 +5,15 @@
 
 * **deps:** bump fastapi from 0.120.0 to 0.135.1 ([e44ab02](https://github.com/dorogoy/l1nkZip/commit/e44ab02e62c76b413c2e03fb4c18342ee4f4a980))
 
+## [1.3.10](https://github.com/dorogoy/l1nkZip/compare/v1.3.9...v1.3.10) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** bump mcp from 2.3.0 to 2.4.1 ([b284244](https://github.com/dorogoy/l1nkZip/commit/b2842446e03574e7e405a60c534005da10116b5d))
+* **deps:** bump pydantic-settings from 2.16.3 to 2.16.4 ([6abe366](https://github.com/dorogoy/l1nkZip/commit/6abe36604b9b82b6196da3ae5a5a42a88010843c))
+* **deps:** bump redis from 8.2.0 to 8.2.1 ([3e02aa8](https://github.com/dorogoy/l1nkZip/commit/3e02aa80c2eeedb6f2e5e1cba060f041fab853e6))
+
 ## [1.3.9](https://github.com/dorogoy/l1nkZip/compare/v1.3.8...v1.3.9) (2026-12-23)
 
 
